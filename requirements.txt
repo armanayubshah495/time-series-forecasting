@@ -1,0 +1,9 @@
+streamlit>=1.30
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+plotly>=5.18
+statsmodels>=0.14
+prophet>=1.1.5
+# TensorFlow provides the LSTM model. Use Python 3.11 or 3.12 on Windows.
+tensorflow>=2.15; python_version < "3.13"
